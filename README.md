@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there, I'm Yiğit Efe 👋
 
-<!--
-**CTRYeet/CTRYeet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Economics student with a strong passion for data analysis, automation scripts, and practical software applications. 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+
+**Languages & Data:**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**Focus Areas:**
+* 📊 Data Analysis & Visualization
+* ⚙️ Process Automation & Custom Scripting
+* 🛠️ Task Optimization Tools
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=CTRYeet&show_icons=true&theme=radial" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CTRYeet&layout=compact&theme=radial" alt="Top Languages" width="48%" />
+</p>
+
+---
+
+📫 **How to reach me:** [LinkedIn] https://www.linkedin.com/in/yi%C4%9Fit-efe-bilgi%C3%A7-3%C3%A78596/
